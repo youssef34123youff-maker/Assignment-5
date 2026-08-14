@@ -1,0 +1,258 @@
+/* 1440px */
+@media (max-width: 1440px) {
+  .card-container {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+  }
+  .last-container {
+    gap: 15px;
+  }
+}
+/* 1200px */
+@media (max-width: 1200px) {
+  .sidebar {
+    width: 25%;
+    padding: 20px 15px;
+  }
+  main {
+    width: 75%;
+    margin-right: 25%;
+  }
+  .dashboard-content {
+    grid-template-columns: 1fr;
+  }
+  .last-container {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "budget budget"
+      "income accounts"
+      "payment payment";
+  }
+  .chart {
+    gap: 20px;
+    padding: 15px 10px 0;
+  }
+}
+/* 992px */
+@media (max-width: 992px) {
+  .sidebar {
+    display: none;
+  }
+  .sidebar-header {
+    margin-bottom: 0;
+  }
+  .nav-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+  .nav-list li a {
+    padding: 10px 14px;
+  }
+  .quick-links {
+    display: none; /* collapse secondary nav on tablets */
+  }
+  main {
+    width: 100%;
+    margin-right: 0;
+    padding: 20px 15px;
+  }
+  .top-header {
+    grid-template-columns: 1fr;
+    justify-items: start;
+    gap: 15px;
+    min-height: auto;
+    padding: 20px;
+  }
+  .user-area {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .card-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .table-head,
+  .transaction-row {
+    grid-template-columns: 2fr fr 1fr;
+  }
+  .table-head span:nth-child(4),
+  .table-head span:nth-child(5),
+  .transaction-row span:nth-child(4),
+  .transaction-row .completed,
+  .transaction-row .pending {
+    display: none; /* hide less critical columns */
+  }
+  .last-container {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "budget"
+      "income"
+      "accounts"
+      "payment";
+  }
+  .budget-summary {
+    grid-template-columns: 1fr;
+  }
+  .budget-summary-left {
+    text-align: right;
+    margin-top: 10px;
+  }
+}
+/* 768px */
+@media (max-width: 768px) {
+  .top-header {
+  position: relative;
+  width: 100%;
+  min-height: 120px;
+  padding: 20px 25px;
+  margin: 0;
+  background-color: white;
+  border-bottom: 1px solid #eee;
+  border-radius: 20px;
+  display: grid;
+  grid-template-columns: auto auto 1fr;
+  align-items: center;
+  gap: 35px;
+}
+  .logo h1,
+  .brand-text h1 {
+    font-size: 24px;
+  }
+  .card-container {
+    grid-template-columns:repeat(3fr,1fr);
+  }
+  
+  .brand {
+    grid-template-columns: 50px 1fr;
+  }
+  .brand-icon {
+    width: 50px;
+    height: 50px;
+    font-size: 22px;
+  }
+  .user p {
+    display: none; 
+  }
+  .chart {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px 15px;
+  }
+  .table-head,
+  .transaction-row {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1.2fr .8fr .8fr;
+    align-items: center;
+    gap: 10px;
+  }  
+   .bill-content {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px 30px;
+  }
+  .payment-card {
+    min-height: 190px;
+    padding: 16px 18px;
+  }
+}
+/* 480px */
+@media (max-width: 480px) {
+  body {
+    font-size: 14px;
+  }
+  .sidebar {
+    display: none;
+    }
+  .nav-list li a span {
+    display: none; 
+  }
+  .nav-list li a {
+    justify-content: center;
+    padding: 12px;
+  }
+  main {
+    padding: 15px 10px;
+  }
+  .top-header {
+    padding: 15px;
+  }
+  .card-container {
+    grid-template-columns:1fr;
+  }
+  .brand-text h1 {
+    font-size: 20px;
+  }
+  .status {
+    font-size: 12px;
+  }
+  .bill-content {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px 30px;
+}
+  .search,
+  .notifications {
+    width: 38px;
+    height: 38px;
+  }
+  .user {
+    grid-template-columns: 40px auto;
+    padding: 5px 8px;
+  }
+  .user img {
+    width: 36px;
+    height: 36px;
+  }
+  .balance-card h2 {
+    font-size: 18px;
+  }
+  .chart {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px 10px;
+    padding: 10px 5px 0;
+  }
+  .income-bar,
+  .expense-bar {
+    width: 18px;
+  }
+  .budget-card {
+    padding: 15px 18px;
+    min-height: auto;
+  }
+  .budget-card-progress {
+    position: static;
+    margin-top: 5px;
+  }
+  .budget-summary {
+   position: relative;
+   width: 100%;
+   min-height: 150px;
+   background-color: #eeeeee;
+   border: 1px solid #ddd;
+   border-radius: 16px;
+   padding: 15px 20px;
+   display: grid;
+   grid-template-columns: 1fr auto;
+   align-items: start;
+   margin-bottom: 20px;
+  }
+  .account-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 12px 0;
+  }
+  .account-balance {
+    align-self: flex-end;
+  }
+  .payment-card {
+    min-height: 170px;
+    padding: 14px 16px;
+  }
+  .card-number {
+    font-size: 15px;
+    margin-top: 20px;
+  }
+  .card-hover {
+    padding: 14px 16px;
+  }
+}
